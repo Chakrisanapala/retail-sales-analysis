@@ -1,0 +1,38 @@
+{
+  "dataset_name": "Sample - Superstore",
+  "dataset_type": "real_benchmark",
+  "source_url": "https://raw.githubusercontent.com/eyowhite/Data-Analysis/main/Sample%20-%20Superstore.csv",
+  "origin": "Tableau (Salesforce) Sample Superstore training dataset",
+  "license": "CC0 / Public Educational & Portfolio Distribution",
+  "retrieved_at_utc": "2026-12-15T09:07:47.574146+00:00",
+  "row_count": 9994,
+  "columns": [
+    "Row ID",
+    "Order ID",
+    "Order Date",
+    "Ship Date",
+    "Ship Mode",
+    "Customer ID",
+    "Customer Name",
+    "Segment",
+    "Country",
+    "City",
+    "State",
+    "Postal Code",
+    "Region",
+    "Product ID",
+    "Category",
+    "Sub-Category",
+    "Product Name",
+    "Sales",
+    "Quantity",
+    "Discount",
+    "Profit"
+  ],
+  "currency": "USD ($)",
+  "limitations": [
+    "Standard Tableau benchmark retail dataset for analytics education; not live proprietary enterprise data.",
+    "Contains line-item order records; lacks product unit cost, inventory levels, and customer demographics.",
+    "Negative Profit values represent unprofitable discounted/high-cost line items rather than explicit return flags."
+  ]
+}
